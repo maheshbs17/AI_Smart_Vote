@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#F8F5ED" />
+  <!-- Biometric concentric iris rings -->
+  <circle cx="32" cy="24" r="15" stroke="#DAD6E2" stroke-width="1.5" stroke-dasharray="4 3" />
+  <circle cx="32" cy="24" r="10.5" stroke="#77835B" stroke-width="1.5" stroke-opacity="0.55" />
+  <!-- Ballot box body -->
+  <path d="M14 31C14 29.3431 15.3431 28 17 28H47C48.6569 28 50 29.3431 50 31V49C50 51.2091 48.2091 53 46 53H18C15.7909 53 14 51.2091 14 49V31Z" fill="#424B35" />
+  <!-- Ballot slot -->
+  <rect x="22" y="31.5" width="20" height="3.5" rx="1.75" fill="#F8F5ED" />
+  <!-- Ballot card entering slot -->
+  <path d="M25 14C25 12.8954 25.8954 12 27 12H37C38.1046 12 39 12.8954 39 14V33H25V14Z" fill="#FFFFFF" stroke="#424B35" stroke-width="2" />
+  <!-- Verification checkmark -->
+  <path d="M28.5 22.5L31 25L36 19.5" stroke="#B85E43" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Terracotta seal dot -->
+  <circle cx="32" cy="43" r="3.5" fill="#B85E43" />
+</svg>

@@ -1,0 +1,29 @@
+:root {
+  /* Core Brand Palette */
+  --color-terracotta: #B85E43;
+  --color-terracotta-deep: #93462F;
+  --color-terracotta-soft: #F3E5E0;
+  --color-lavender-grey: #DAD6E2;
+  --color-olive: #77835B;
+  --color-olive-deep: #566040;
+  --color-ivory: #F8F5ED;
+  --color-ivory-warm: #F1ECE0;
+  --color-dark-olive: #424B35;
+  --color-surface: #FFFFFF;
+  --color-soft-border: #D7D3CA;
+
+  /* Semantic Status Tokens */
+  --color-status-success: #566040;
+  --color-status-warning: #9A6324;
+  --color-status-error: #93462F;
+  --color-status-info: #424B35;
+
+  /* Spacing & Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+
+  /* Focus Ring */
+  --focus-ring: 2px solid #93462F;
+}
